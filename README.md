@@ -29,7 +29,7 @@
   <img src="https://skillicons.dev/icons?i=python,fastapi,js,ts,react,angular,php,tailwind,git,github&theme=dark" />
 </p>
 
-### 🌸 GitHub Activity
+
 
 ### 🌸 GitHub Activity
 
