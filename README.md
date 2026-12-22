@@ -31,10 +31,12 @@
 
 ### 🌸 GitHub Activity
 
+### 🌸 GitHub Activity
+
 <p align="center">
   <img
-    src="https://raw.githubusercontent.com/laylapais/laylapais/main/github-activity.svg"
-    alt="Contribuições GitHub"
+    src="https://ghchart.rshah.org/FF69B4/laylapais"
+    alt="Gráfico de contribuições GitHub"
     width="100%"
   />
 </p>
