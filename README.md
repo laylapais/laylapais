@@ -34,8 +34,8 @@
 
 <p align="center">
   <img
-    src="./assets/github-activity.svg"
-    alt="Contribuições GitHub em tons de rosa"
+    src="./github-activity.svg"
+    alt="Contribuições GitHub"
     width="100%"
   />
 </p>
