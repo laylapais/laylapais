@@ -34,8 +34,9 @@
 
 <p align="center">
   <img
-    src="https://gh-heat.anishroy.com/api/laylapais/svg?colors=ffc0cb,ffb6c1,ff69b4,ff1493,c71585&darkMode=true"
+    src="./assets/github-activity.svg"
     alt="Contribuições GitHub em tons de rosa"
     width="100%"
   />
 </p>
+
