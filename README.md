@@ -9,13 +9,15 @@
   Desenvolvendo soluções com código, criatividade e inteligência.
 </p>
 
+
 <p align="center">
-  <a href="https://www.linkedin.com/in/layla-pais-1b8618262/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-FF69B4?style=flat-square&logo=linkedin&logoColor=white" />
-  </a>
+  <img
+    src="https://raw.githubusercontent.com/laylapais/laylapais/main/github-activity.svg"
+    alt="GitHub Activity - Layla"
+    width="100%"
+  />
 </p>
 
----
 
 ### 🌷 Sobre mim
 
